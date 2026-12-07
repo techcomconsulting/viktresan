@@ -37,30 +37,57 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kostar det något?","acceptedAnswer":{"@type":"Answer","text":"Nej. Viktresan är gratis att använda."}},{"@type":"Question","name":"Vem ser mina uppgifter?","acceptedAnswer":{"@type":"Answer","text":"Bara du. Andra ser bara det du själv väljer att dela. Vi säljer aldrig dina uppgifter och följer inte vad du gör på andra sidor."}},{"@type":"Question","name":"Hur tjänar ni pengar?","acceptedAnswer":{"@type":"Answer","text":"Under Tips och prylar finns tydligt märkta reklamlänkar till butiker. Köper du något där får vi en liten ersättning. Det kostar inget extra för dig, och vi lämnar aldrig ut uppgifter om dig."}},{"@type":"Question","name":"Måste jag visa hur mycket jag väger?","acceptedAnswer":{"@type":"Answer","text":"Nej. Du kan välja att bara dela procent, till exempel \"−4 %\". Eller inte dela något alls."}},{"@type":"Question","name":"Fungerar det på Android?","acceptedAnswer":{"@type":"Answer","text":"Ja. Viktresan fungerar på iPhone, Android och dator. Du behöver inte ladda ner något från App Store eller Google Play."}},{"@type":"Question","name":"Hur lägger jag appen på hemskärmen?","acceptedAnswer":{"@type":"Answer","text":"iPhone: öppna i Safari, tryck på dela-knappen och välj Lägg till på hemskärmen.Android: öppna i Chrome, tryck på menyn ⋮ och välj Lägg till på startskärmen."}},{"@type":"Question","name":"Kan jag radera allt?","acceptedAnswer":{"@type":"Answer","text":"Ja. Under Profil kan du ladda ner eller radera alla dina uppgifter. Då försvinner allt direkt."}},{"@type":"Question","name":"Kan jag visa mina värden för läkaren?","acceptedAnswer":{"@type":"Answer","text":"Ja. Under Rapport till vården gör du en sammanfattning av vikt, BMI, mått och blodvärden. Spara den som PDF eller skicka en länk. Länken slutar gälla av sig själv och kan stängas av när du vill."}},{"@type":"Question","name":"Ersätter appen läkare eller dietist?","acceptedAnswer":{"@type":"Answer","text":"Nej. Kalorier och mål är uppskattningar. Prata med vården innan du gör stora förändringar."}}]}</script><!--/JSONLD-->
 </head>
 <body>
-<main id="app"><div class="boot">Laddar…</div><!--LANDING--><div id="seo"><div class="screen no-nav" style="gap:28px;max-width:560px">
-    <section class="stack-lg" style="gap:18px">
-      <div class="row" style="gap:10px"><img src="icons/icon-192.png" alt="" width="40" height="40" style="border-radius:12px"><b style="font-size:20px">Viktresan</b>
-        <a href="/butik/" class="btn ghost sm" style="margin-left:auto">Butik</a>
-        <a href="#/login" class="btn ghost sm">Logga in</a></div>
-      <h1 style="font-size:36px;line-height:1.08">Gå ner i vikt.<br><span style="color:var(--accent)">Tillsammans.</span></h1>
-      <p style="font-size:18px;line-height:1.45;color:var(--muted)">Följ vikt, mått, kost och blodvärden. Peppa varandra i familjen. Du väljer själv vad du delar.</p>
-      <div class="stack" style="gap:10px">
-    <a class="btn primary block" href="#/registrera" style="height:56px;font-size:18px">Skapa konto gratis</a>
-    <a class="btn outline block" href="#/login">Jag har redan ett konto</a></div>
-      <div class="row" style="gap:14px;flex-wrap:wrap;font-size:14px;color:var(--muted)">
-        <span class="row" style="gap:4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Gratis</span>
-        <span class="row" style="gap:4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Privat</span>
-        <span class="row" style="gap:4px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ingen spårning</span>
-      </div>
-    </section>
+<main id="app"><div class="boot">Laddar…</div><!--LANDING--><div id="seo"><div class="lp">
+  <header class="lp-top"><div class="lp-wrap lp-top-in">
+    <a class="lp-logo" href="#/valkommen"><img src="icons/icon-192.png" alt="" width="36" height="36">Viktresan</a>
+    <a href="/butik/" class="lp-link hide-s">Butik</a>
+    <a href="#/login" class="lp-link">Logga in</a>
+  </div></header>
 
-    <div style="padding:6px 0 10px"><div aria-hidden="true" style="width:100%;max-width:260px;margin:0 auto;border-radius:34px;background:#1B1D1C;padding:8px;box-shadow:0 18px 40px rgba(62,42,92,.25);transform:rotate(-2deg)">
+  <div class="lp-wrap">
+    <section class="lp-hero">
+      <div data-reveal>
+        <span class="lp-eyebrow"><i></i>Webbapp för iPhone, Android och dator</span>
+        <h1>Din viktresa.<br><span>Ditt tempo.</span></h1>
+        <p class="lp-lead">Följ vikt, kost, mått och hälsa på ett och samma ställe. Samla dina framsteg och gör resan enklare tillsammans.</p>
+        <div class="lp-ctas">
+          <a class="lp-btn primary" href="#/registrera">Börja din resa <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="lp-btn ghost" href="#/login">Jag har redan ett konto</a>
+        </div>
+        <div class="lp-trust"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Privat från början</span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Data sparas i EU</span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ingen spårning</span></div>
+      </div>
+      <div class="lp-art" data-reveal>
+        <svg class="scene" viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="lpSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE3"/><stop offset="1" stop-color="#E3EFE3"/></linearGradient>
+    <linearGradient id="lpH1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9D3BC"/><stop offset="1" stop-color="#8CC2A5"/></linearGradient>
+    <linearGradient id="lpH2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E9C7C"/><stop offset="1" stop-color="#4A8566"/></linearGradient>
+    <linearGradient id="lpH3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E5C47"/><stop offset="1" stop-color="#1E3B2F"/></linearGradient>
+  </defs>
+  <rect width="400" height="440" fill="url(#lpSky)"/>
+  <circle class="sun" cx="300" cy="92" r="38" fill="#F6D9A8" opacity=".9"/>
+  <g class="cloud" opacity=".9"><ellipse cx="60" cy="70" rx="38" ry="12" fill="#fff"/><ellipse cx="82" cy="62" rx="22" ry="12" fill="#fff"/></g>
+  <g class="cloud c2" opacity=".75"><ellipse cx="40" cy="128" rx="30" ry="9" fill="#fff"/><ellipse cx="58" cy="122" rx="16" ry="9" fill="#fff"/></g>
+  <path d="M0 230 C70 190 140 205 210 220 S340 185 400 200 L400 440 L0 440 Z" fill="url(#lpH1)"/>
+  <path d="M0 290 C90 250 170 270 250 285 S360 262 400 272 L400 440 L0 440 Z" fill="url(#lpH2)"/>
+  <g fill="#2E5C47"><path d="M46 262 l9 -26 l9 26 z"/><rect x="53.5" y="262" width="3" height="7"/><path d="M70 256 l9 -26 l9 26 z"/><rect x="77.5" y="256" width="3" height="7"/><path d="M330 252 l9 -26 l9 26 z"/><rect x="337.5" y="252" width="3" height="7"/><path d="M356 258 l9 -26 l9 26 z"/><rect x="363.5" y="258" width="3" height="7"/><path d="M304 260 l9 -26 l9 26 z"/><rect x="311.5" y="260" width="3" height="7"/></g>
+  <path d="M0 350 C110 320 200 345 290 360 S370 350 400 352 L400 440 L0 440 Z" fill="url(#lpH3)"/>
+  <path id="lpPath" d="M40 440 C90 400 200 395 170 350 S120 300 210 285 S300 262 268 238" fill="none" stroke="#F4EFE3" stroke-width="7" stroke-linecap="round" opacity=".85" stroke-dasharray="1 12"/>
+  <g class="walker"><circle r="7" fill="#fff"/><circle r="4" fill="#1E3B2F"/>
+    <animateMotion dur="14s" repeatCount="indefinite" rotate="0" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#lpPath"/></animateMotion></g>
+</svg>
+        <video class="lp-video hero" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
+  data-video="jogga" data-poster="assets/video/jogga.jpg"></video><span class="lp-shade" aria-hidden="true"></span>
+        <span class="lp-tag">Exempel</span>
+        <div class="lp-float a">🏅 Nytt märke</div>
+        <div class="lp-float b">💚 Peppad av familjen</div>
+        <div class="lp-phone"><div aria-hidden="true" style="width:100%;max-width:260px;margin:0 auto;border-radius:34px;background:#1B1D1C;padding:8px;box-shadow:0 18px 40px rgba(62,42,92,.25);transform:rotate(-2deg)">
   <div style="border-radius:27px;background:var(--bg);padding:16px 12px 14px;display:flex;flex-direction:column;gap:10px;min-height:300px">
   <div class="between"><b style="font-size:15px">Hej Anna!</b><span class="chip good" style="font-size:11px">Vecka 6</span></div>
   <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><span class="small muted">Sedan start</span>
     <div style="font-size:30px;font-weight:700;color:var(--accent-dark);letter-spacing:-.02em">−4,2 %</div><svg viewBox="0 0 200 60" width="100%" height="60" aria-hidden="true">
   <path d="M0 12 C30 14 40 22 60 24 S100 30 120 38 S170 46 200 50 L200 60 L0 60 Z" fill="#F3EEFA"/>
-  <path d="M0 12 C30 14 40 22 60 24 S100 30 120 38 S170 46 200 50" fill="none" stroke="#7B5EA7" stroke-width="3" stroke-linecap="round"/>
+  <path class="line" d="M0 12 C30 14 40 22 60 24 S100 30 120 38 S170 46 200 50" fill="none" stroke="#7B5EA7" stroke-width="3" stroke-linecap="round"/>
   <circle cx="200" cy="50" r="4" fill="#7B5EA7"/></svg></div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
     <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><span class="small muted" style="font-size:11px">Midja</span><div style="font-weight:700">−5 cm</div></div>
@@ -68,113 +95,153 @@
   </div>
   <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:8px"><span style="width:28px;height:28px;border-radius:14px;background:var(--pink-soft);color:var(--pink);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">M</span>
     <span class="small" style="line-height:1.3"><b>Martin</b> peppade dig 💪</span></div></div></div></div></div>
-
-    <section class="stack-lg">
-      <h2 style="font-size:24px">Så fungerar det</h2>
-      
-        <div class="row" style="gap:14px;align-items:flex-start">
-          <span style="width:40px;height:40px;border-radius:20px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex-shrink:0">1</span>
-          <div class="stack" style="gap:2px"><b style="font-size:17px">Skapa ett konto</b><span class="muted" style="font-size:15px">Det tar en minut. Ingen app att ladda ner.</span></div></div>
-        <div class="row" style="gap:14px;align-items:flex-start">
-          <span style="width:40px;height:40px;border-radius:20px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex-shrink:0">2</span>
-          <div class="stack" style="gap:2px"><b style="font-size:17px">Väg och mät dig</b><span class="muted" style="font-size:15px">Skriv in din vikt och dina mått när du vill.</span></div></div>
-        <div class="row" style="gap:14px;align-items:flex-start">
-          <span style="width:40px;height:40px;border-radius:20px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex-shrink:0">3</span>
-          <div class="stack" style="gap:2px"><b style="font-size:17px">Dela om du vill</b><span class="muted" style="font-size:15px">Bjud in familj och vänner. Peppa varandra.</span></div></div>
-    </section>
-
-    <section class="stack-lg">
-      <h2 style="font-size:24px">Det här kan du göra</h2>
-      <div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><span class="small muted">Vikt</span><svg viewBox="0 0 200 60" width="100%" height="60" aria-hidden="true">
-  <path d="M0 12 C30 14 40 22 60 24 S100 30 120 38 S170 46 200 50 L200 60 L0 60 Z" fill="#F3EEFA"/>
-  <path d="M0 12 C30 14 40 22 60 24 S100 30 120 38 S170 46 200 50" fill="none" stroke="#7B5EA7" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="200" cy="50" r="4" fill="#7B5EA7"/></svg></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Vikt och mått</b><span class="muted" style="font-size:15px;line-height:1.45">Väg dig och mät midja, höft, arm och lår. Se hur det går i en graf.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:12px"><svg viewBox="0 0 80 80" width="74" height="74" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="none" stroke="#F0EDE8" stroke-width="9"/>
-  <circle cx="40" cy="40" r="32" fill="none" stroke="#2E7A5C" stroke-width="9" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="70" transform="rotate(-90 40 40)"/>
-  <text x="40" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#1B1D1C">640</text></svg><div class="stack" style="gap:2px"><b>kcal kvar</b><span class="small muted">💧 1,25 liter vatten</span></div></div></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Kost och vatten</b><span class="muted" style="font-size:15px;line-height:1.45">Räkna kalorier, protein och vatten. Få förslag på ett kalorimål som passar dig.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:12px;justify-content:center"><div style="border:2.5px solid var(--accent);border-radius:12px;padding:6px 8px"><svg viewBox="0 0 120 50" width="120" height="50" aria-hidden="true"><rect x="2" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="11.200000000000001" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="18.800000000000004" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="24.800000000000004" y="0" width="3.2" height="50" fill="#1B1D1C"/><rect x="30.800000000000004" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="38.400000000000006" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="44.400000000000006" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="52.00000000000001" y="0" width="3.2" height="50" fill="#1B1D1C"/><rect x="58.00000000000001" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="67.2" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="71.60000000000001" y="0" width="3.2" height="50" fill="#1B1D1C"/><rect x="80.80000000000001" y="0" width="1.6" height="50" fill="#1B1D1C"/></svg></div></div></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Skanna streckkoden</b><span class="muted" style="font-size:15px;line-height:1.45">Håll kameran mot förpackningen. Appen hittar maten direkt.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:10px"><span style="width:34px;height:34px;border-radius:10px;background:#EAF4EE;color:#1F5A41;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M10 21l2-6 3 3v3M8 12l3-4 3 2 3-1M11 8l-1 5"/></svg></span><span class="grow"><b>Promenad</b><br><span class="small muted">45 min</span></span><b style="color:#2E7A5C">+223</b></div></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Träning</b><span class="muted" style="font-size:15px;line-height:1.45">Lägg in promenad, gym eller kalorier från klockan. Då får du äta lite mer.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="small" style="line-height:1.4"><b>Anna</b> · nytt inlägg<br>Ner 1 % den här veckan! 🎉</div><div class="row" style="gap:6px;margin-top:8px;font-size:15px">❤️ 💪 👏 <span class="small muted">3 kommentarer</span></div></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Peppa varandra</b><span class="muted" style="font-size:15px;line-height:1.45">Dela med familj och vänner. Skriv inlägg, kommentera och ge hjärtan.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:8px;font-size:26px;justify-content:center">🌱 💪 ⭐ 📏 🔥</div>
-      <div class="stack" style="gap:4px;margin-top:8px"><div class="between" style="font-size:14px"><span>🥇 Anna</span><b style="color:var(--accent)">−4,1 %</b></div><div class="between" style="font-size:14px"><span>🥈 Martin</span><b style="color:var(--accent)">−3,6 %</b></div><div class="between" style="font-size:14px"><span>🥉 Bo</span><b style="color:var(--accent)">−2,2 %</b></div></div></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Märken och utmaningar</b><span class="muted" style="font-size:15px;line-height:1.45">Få märken och konfetti när du klarar ett delmål. Utmana familjen – vem går ner flest procent? Appen visar också när du når ditt mål.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="between" style="align-items:baseline"><span class="small muted">Långtidssocker</span><span class="chip" style="background:#E6F2EC;color:#1F5A41;font-size:11px">Inom normal</span></div>
-      <div style="font-size:24px;font-weight:700">40 <span class="small muted">mmol/mol</span></div>
-      <svg viewBox="0 0 200 50" style="width:100%;height:auto;display:block" aria-hidden="true"><rect x="0" y="22" width="200" height="28" rx="6" fill="#E6F2EC"/><polyline points="8,8 100,20 192,34" fill="none" stroke="#7B5EA7" stroke-width="3" stroke-linecap="round"/><circle cx="192" cy="34" r="4.5" fill="#fff" stroke="#7B5EA7" stroke-width="3"/></svg></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Blodvärden och blodtryck</b><span class="muted" style="font-size:15px;line-height:1.45">Skriv in blodsocker, kolesterol, blodtryck och puls. Se hur värdena förbättras när du går ner i vikt.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="stack" style="gap:6px"><span style="font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--accent)">HÄLSORAPPORT</span>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px"><div style="background:var(--accent-soft);border-radius:8px;padding:6px"><div style="font-size:10px;color:var(--accent-ink)">Vikt</div><b style="font-size:13px">−10 kg</b></div><div style="background:var(--accent-soft);border-radius:8px;padding:6px"><div style="font-size:10px;color:var(--accent-ink)">BMI</div><b style="font-size:13px">29,7</b></div><div style="background:var(--accent-soft);border-radius:8px;padding:6px"><div style="font-size:10px;color:var(--accent-ink)">Midja</div><b style="font-size:13px">−12 cm</b></div></div>
-      <div class="row" style="gap:6px"><span class="chip neutral" style="font-size:11px">PDF</span><span class="chip neutral" style="font-size:11px">Länk i 7 dagar</span></div></div></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Rapport till vården</b><span class="muted" style="font-size:15px;line-height:1.45">Gör en snygg sammanfattning till läkaren. Spara som PDF eller skicka en länk som slutar gälla av sig själv.</span></div></div><div class="card stack" style="gap:12px;background:linear-gradient(180deg,#fff,#FBF9FD)">
-        <div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div style="aspect-ratio:4/3;border-radius:10px;background:linear-gradient(160deg,var(--accent-soft),var(--pink-soft));display:flex;align-items:flex-end;padding:6px"><span class="chip neutral" style="font-size:11px;padding:3px 8px">Före</span></div><div style="aspect-ratio:4/3;border-radius:10px;background:linear-gradient(160deg,var(--accent-soft),var(--pink-soft));display:flex;align-items:flex-end;padding:6px"><span class="chip neutral" style="font-size:11px;padding:3px 8px">Nu</span></div></div></div>
-        <div class="stack" style="gap:4px"><b style="font-size:18px">Bilder och behandling</b><span class="muted" style="font-size:15px;line-height:1.45">Spara före- och efterbilder. Håll koll på mediciner och behandlingar.</span></div></div>
-    </section>
-
-    <section class="card stack-lg" style="background:var(--accent-soft);box-shadow:none">
-      <div class="row" style="gap:10px;color:var(--accent-ink)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h2 style="font-size:22px;color:var(--accent-ink)">Tryggt och privat</h2></div>
-      
-        <div class="row" style="gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:var(--accent-ink)"><span style="flex-shrink:0;margin-top:2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Allt du sparar är <b>privat</b> från början.</span></div>
-        <div class="row" style="gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:var(--accent-ink)"><span style="flex-shrink:0;margin-top:2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Du väljer <b>vem</b> som får se <b>vad</b>. Vikt, mått, kost, bilder – var för sig.</span></div>
-        <div class="row" style="gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:var(--accent-ink)"><span style="flex-shrink:0;margin-top:2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Du kan dela <b>bara procent</b>, utan att visa kilo.</span></div>
-        <div class="row" style="gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:var(--accent-ink)"><span style="flex-shrink:0;margin-top:2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Vi följer <b>GDPR</b>. Allt sparas i <b>EU</b>, och du kan ladda ner och radera allt när du vill.</span></div>
-      <a href="#/integritet" style="font-weight:600">Läs mer om integritet</a>
-    </section>
-
-    <section class="stack-lg">
-      <h2 style="font-size:24px">Vanliga frågor</h2>
-      <div class="card flush">
-        <details style="">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Kostar det något?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Nej. Viktresan är gratis att använda.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Vem ser mina uppgifter?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Bara du. Andra ser bara det du själv väljer att dela. Vi säljer aldrig dina uppgifter och följer inte vad du gör på andra sidor.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Hur tjänar ni pengar?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Under <b>Tips och prylar</b> finns tydligt märkta reklamlänkar till butiker. Köper du något där får vi en liten ersättning. Det kostar inget extra för dig, och vi lämnar aldrig ut uppgifter om dig.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Måste jag visa hur mycket jag väger?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Nej. Du kan välja att bara dela <b>procent</b>, till exempel "−4 %". Eller inte dela något alls.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Fungerar det på Android?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Ja. Viktresan fungerar på iPhone, Android och dator. Du behöver inte ladda ner något från App Store eller Google Play.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Hur lägger jag appen på hemskärmen?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)"><b>iPhone:</b> öppna i Safari, tryck på dela-knappen och välj <b>Lägg till på hemskärmen</b>.<br><b>Android:</b> öppna i Chrome, tryck på menyn ⋮ och välj <b>Lägg till på startskärmen</b>.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Kan jag radera allt?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Ja. Under Profil kan du ladda ner eller radera alla dina uppgifter. Då försvinner allt direkt.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Kan jag visa mina värden för läkaren?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Ja. Under <b>Rapport till vården</b> gör du en sammanfattning av vikt, BMI, mått och blodvärden. Spara den som PDF eller skicka en länk. Länken slutar gälla av sig själv och kan stängas av när du vill.</p></details><details style="border-top:1px solid var(--line);">
-          <summary style="list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:center">Ersätter appen läkare eller dietist?<span aria-hidden="true" style="color:var(--accent);font-size:22px;line-height:1">+</span></summary>
-          <p style="padding:0 18px 16px;font-size:15px;line-height:1.5;color:var(--muted)">Nej. Kalorier och mål är uppskattningar. Prata med vården innan du gör stora förändringar.</p></details>
       </div>
     </section>
 
-    <section class="card stack-lg" style="text-align:center;background:linear-gradient(135deg,#F6EEFA,#FCEFF4);box-shadow:none">
-      <h2 style="font-size:24px">Redo att börja?</h2>
-      <p class="muted" style="font-size:16px">Det är gratis och tar en minut.</p>
-      <div class="stack" style="gap:10px">
-    <a class="btn primary block" href="#/registrera" style="">Skapa konto gratis</a>
-    <a class="btn outline block" href="#/login">Jag har redan ett konto</a></div>
+    <section class="lp-sec" style="padding-top:24px">
+      <div data-reveal><span class="lp-kicker">Viktresan i korthet</span>
+        <h2 class="lp-h2">Allt du behöver för resan, på ett ställe.</h2></div>
+      <div class="lp-pillars">
+        <div class="lp-pillar" data-reveal><span class="n">1</span><h3>Följ din vikt och utveckling</h3><p>Väg dig och mät dig när du vill. Se hela resan i grafer och procent.</p></div><div class="lp-pillar" data-reveal><span class="n">2</span><h3>Registrera kost och hälsovärden</h3><p>Skriv in dina måltider, vatten och träning. Följ blodtryck och andra värden över tid.</p></div><div class="lp-pillar" data-reveal><span class="n">3</span><h3>Gör resan tillsammans</h3><p>Bjud in familj och vänner. Peppa varandra och välj själv vad ni delar.</p></div>
+      </div>
     </section>
 
-    <section class="stack-lg">
-      <h2 style="font-size:20px">Känner du någon som vill följa med?</h2>
-      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+    <section class="lp-sec" style="padding-top:8px">
+      
+  <div class="lp-feature">
+    <div class="lp-feature-art draw" data-reveal><span class="lp-tag">Exempel</span><div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><span class="small muted">Vikt</span><svg viewBox="0 0 200 60" width="100%" height="60" aria-hidden="true">
+  <path d="M0 12 C30 14 40 22 60 24 S100 30 120 38 S170 46 200 50 L200 60 L0 60 Z" fill="#F3EEFA"/>
+  <path class="line" d="M0 12 C30 14 40 22 60 24 S100 30 120 38 S170 46 200 50" fill="none" stroke="#7B5EA7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="200" cy="50" r="4" fill="#7B5EA7"/></svg></div></div>
+    <div data-reveal>
+      <span class="lp-kicker">Viktutveckling</span>
+      <h3>Se din resa ta form.</h3>
+      <ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Väg dig och mät midja, höft, arm och lår.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Följ utvecklingen i en tydlig graf.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Lägg in en mätning i efterhand om du hamnat efter.</span></li></ul>
+    </div>
+  </div>
+      
+  <div class="lp-feature flip">
+    <div class="lp-feature-art draw" data-reveal><span class="lp-tag">Exempel</span><div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:8px;font-size:26px;justify-content:center">🌱 💪 ⭐ 📏 🔥</div>
+      <div class="stack" style="gap:4px;margin-top:8px"><div class="between" style="font-size:14px"><span>🥇 Anna</span><b style="color:var(--accent)">−4,1 %</b></div><div class="between" style="font-size:14px"><span>🥈 Martin</span><b style="color:var(--accent)">−3,6 %</b></div><div class="between" style="font-size:14px"><span>🥉 Bo</span><b style="color:var(--accent)">−2,2 %</b></div></div></div></div>
+    <div data-reveal>
+      <span class="lp-kicker">Framsteg och mål</span>
+      <h3>Fira varje steg på vägen.</h3>
+      <ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Märken och konfetti när du når ett delmål.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Utmana familjen – vem går ner flest procent?</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Se när du beräknas nå ditt mål.</span></li></ul>
+    </div>
+  </div>
+      
+  <div class="lp-feature">
+    <div class="lp-feature-art draw" data-reveal><span class="lp-tag">Exempel</span><div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:12px"><svg viewBox="0 0 80 80" width="74" height="74" aria-hidden="true"><circle cx="40" cy="40" r="32" fill="none" stroke="#F0EDE8" stroke-width="9"/>
+  <circle cx="40" cy="40" r="32" fill="none" stroke="#2E7A5C" stroke-width="9" stroke-linecap="round" stroke-dasharray="201" stroke-dashoffset="70" transform="rotate(-90 40 40)"/>
+  <text x="40" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="#1B1D1C">640</text></svg><div class="stack" style="gap:2px"><b>kcal kvar</b><span class="small muted">💧 1,25 liter vatten</span></div></div></div><div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="row" style="gap:12px;justify-content:center"><div style="border:2.5px solid var(--accent);border-radius:12px;padding:6px 8px"><svg viewBox="0 0 120 50" width="120" height="50" aria-hidden="true"><rect x="2" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="11.200000000000001" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="18.800000000000004" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="24.800000000000004" y="0" width="3.2" height="50" fill="#1B1D1C"/><rect x="30.800000000000004" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="38.400000000000006" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="44.400000000000006" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="52.00000000000001" y="0" width="3.2" height="50" fill="#1B1D1C"/><rect x="58.00000000000001" y="0" width="4.800000000000001" height="50" fill="#1B1D1C"/><rect x="67.2" y="0" width="1.6" height="50" fill="#1B1D1C"/><rect x="71.60000000000001" y="0" width="3.2" height="50" fill="#1B1D1C"/><rect x="80.80000000000001" y="0" width="1.6" height="50" fill="#1B1D1C"/></svg></div></div></div></div>
+    <div data-reveal>
+      <span class="lp-kicker">Kost och registrering</span>
+      <h3>Koll på maten, utan krångel.</h3>
+      <ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Registrera dina måltider och följ kalorier, protein och vatten.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Skanna streckkoden på förpackningen.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Saknas en vara? Lägg till den själv på några sekunder.</span></li></ul>
+    </div>
+  </div>
+      
+  <div class="lp-feature flip">
+    <div class="lp-feature-art draw" data-reveal><span class="lp-tag">Exempel</span><div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="between" style="align-items:baseline"><span class="small muted">Långtidssocker</span><span class="chip" style="background:#E6F2EC;color:#1F5A41;font-size:11px">Inom normal</span></div>
+      <div style="font-size:24px;font-weight:700">40 <span class="small muted">mmol/mol</span></div>
+      <svg viewBox="0 0 200 50" style="width:100%;height:auto;display:block" aria-hidden="true"><rect x="0" y="22" width="200" height="28" rx="6" fill="#E6F2EC"/><polyline points="8,8 100,20 192,34" fill="none" stroke="#7B5EA7" stroke-width="3" stroke-linecap="round"/><circle cx="192" cy="34" r="4.5" fill="#fff" stroke="#7B5EA7" stroke-width="3"/></svg></div><div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="stack" style="gap:6px"><span style="font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--accent)">HÄLSORAPPORT</span>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px"><div style="background:var(--accent-soft);border-radius:8px;padding:6px"><div style="font-size:10px;color:var(--accent-ink)">Vikt</div><b style="font-size:13px">−10 kg</b></div><div style="background:var(--accent-soft);border-radius:8px;padding:6px"><div style="font-size:10px;color:var(--accent-ink)">BMI</div><b style="font-size:13px">29,7</b></div><div style="background:var(--accent-soft);border-radius:8px;padding:6px"><div style="font-size:10px;color:var(--accent-ink)">Midja</div><b style="font-size:13px">−12 cm</b></div></div>
+      <div class="row" style="gap:6px"><span class="chip neutral" style="font-size:11px">PDF</span><span class="chip neutral" style="font-size:11px">Länk i 7 dagar</span></div></div></div></div>
+    <div data-reveal>
+      <span class="lp-kicker">Hälsa och statistik</span>
+      <h3>Dina värden, samlade över tid.</h3>
+      <ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Följ blodsocker, kolesterol, blodtryck och puls.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Gör en sammanfattning till vården som PDF eller länk.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Du bestämmer själv vad som tas med.</span></li></ul>
+    </div>
+  </div>
+      
+  <div class="lp-feature">
+    <div class="lp-feature-art draw" data-reveal><span class="lp-tag">Exempel</span><div style="background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:12px;"><div class="small" style="line-height:1.4"><b>Anna</b> · nytt inlägg<br>Ner 1 % den här veckan! 🎉</div><div class="row" style="gap:6px;margin-top:8px;font-size:15px">❤️ 💪 👏 <span class="small muted">3 kommentarer</span></div></div></div>
+    <div data-reveal>
+      <span class="lp-kicker">Tillsammans</span>
+      <h3>Lättare när man inte är ensam.</h3>
+      <ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Dela med familj och vänner – bara det du väljer.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Skriv inlägg, kommentera och ge hjärtan.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Dela bara procent om du inte vill visa kilo.</span></li></ul>
+    </div>
+  </div>
+
+      <div data-reveal style="margin-top:24px"><h3 style="font-size:24px;font-weight:800">Och lite till</h3></div>
+      <div class="lp-more">
+        <div data-reveal><b>Träning</b><span>Lägg in promenad, gym eller kalorier från klockan. Då får du äta lite mer.</span></div><div data-reveal><b>Bilder och behandling</b><span>Spara före- och efterbilder. Håll koll på mediciner och behandlingar.</span></div>
+        <div data-reveal><b>Recept och mediciner</b><span>Spara dina recept och kryssa i när du har tagit din medicin.</span></div>
+      </div>
+    </section>
+
+    <section class="lp-moment" data-reveal>
+      <video class="lp-video " muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
+  data-video="trana" data-poster="assets/video/trana.jpg"></video>
+      <span class="lp-shade" aria-hidden="true"></span>
+      <div class="lp-moment-text">
+        <span class="lp-kicker" style="color:var(--lp-mint)">Rörelse på ditt sätt</span>
+        <h2>Promenad, löpning eller gym.</h2>
+        <p>Lägg in din träning och se hur den påverkar dagen. Allt räknas.</p>
+      </div>
+    </section>
+
+    <section class="lp-story" data-reveal>
+      <span class="glow" aria-hidden="true"></span>
+      <span class="lp-kicker" style="color:var(--lp-mint)">Varför Viktresan</span>
+      <h2 style="margin-top:10px">Det handlar inte bara om kilon. <em>Det handlar om att må bättre.</em></h2>
+      <p class="lp-sub">Varje resa ser olika ut. Viktresan hjälper dig att se dina framsteg, hitta vanor som håller och få stöd av dem du tycker om.</p>
+      <div class="lp-values">
+        <div data-reveal><span class="ic">🌱</span><b>Små framsteg</b><span>Varje litet steg räknas – och syns.</span></div><div data-reveal><span class="ic">🔁</span><b>Hållbara vanor</b><span>Vanor du kan leva med, i ditt eget tempo.</span></div><div data-reveal><span class="ic">🔥</span><b>Motivation</b><span>Märken, mål och pepp från familjen.</span></div><div data-reveal><span class="ic">🧭</span><b>Din egen resa</b><span>Ingen jämför – det är din väg.</span></div>
+      </div>
+    </section>
+
+    <section class="lp-sec">
+      <div data-reveal><span class="lp-kicker">Kom igång</span><h2 class="lp-h2">Tre steg. En minut.</h2></div>
+      <div class="lp-steps">
+        <div class="lp-step" data-reveal><b>Skapa ett konto</b><span>Det tar en minut. Inget att ladda ner.</span></div><div class="lp-step" data-reveal><b>Väg och mät dig</b><span>Skriv in din vikt och dina mått när du vill.</span></div><div class="lp-step" data-reveal><b>Dela om du vill</b><span>Bjud in familj och vänner och peppa varandra.</span></div>
+      </div>
+    </section>
+
+    <section class="lp-safe" data-reveal>
+      <div><span class="lp-kicker">Tryggt och privat</span><h2 class="lp-h2" style="font-size:clamp(28px,4vw,44px)">Dina uppgifter är dina.</h2>
+        <p class="lp-sub" style="font-size:17px"><a href="#/integritet" style="font-weight:700">Läs integritetspolicyn</a> · <a href="#/villkor" style="font-weight:700">Villkor</a></p></div>
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Allt du sparar är <b>privat</b> från början.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Du väljer <b>vem</b> som får se <b>vad</b> – vikt, mått, kost och bilder var för sig.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Du kan dela <b>bara procent</b>, utan att visa kilo.</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Vi följer <b>GDPR</b>. Allt sparas i <b>EU</b>, och du kan ladda ner och radera allt när du vill.</span></li>
+      </ul>
+    </section>
+
+    <section class="lp-sec">
+      <div data-reveal><span class="lp-kicker">Webbapp</span><h2 class="lp-h2">Lägg appen på hemskärmen.</h2>
+        <p class="lp-sub">Viktresan är en webbapp. Den fungerar direkt i webbläsaren och kan läggas på hemskärmen som en vanlig app.</p></div>
+      <div class="lp-install">
+        <div data-reveal><b> iPhone och iPad</b><span>Öppna viktresan.online i <b>Safari</b>, tryck på dela-knappen och välj <b>Lägg till på hemskärmen</b>.</span></div>
+        <div data-reveal><b>Android</b><span>Öppna viktresan.online i <b>Chrome</b>, tryck på menyn ⋮ och välj <b>Lägg till på startskärmen</b>.</span></div>
+      </div>
+    </section>
+
+    <section class="lp-sec" style="padding-top:8px">
+      <div data-reveal><span class="lp-kicker">Frågor och svar</span><h2 class="lp-h2">Vanliga frågor</h2></div>
+      <div class="lp-faq" data-reveal>
+        <details><summary>Kostar det något?<i aria-hidden="true">+</i></summary><p>Nej. Viktresan är gratis att använda.</p></details><details><summary>Vem ser mina uppgifter?<i aria-hidden="true">+</i></summary><p>Bara du. Andra ser bara det du själv väljer att dela. Vi säljer aldrig dina uppgifter och följer inte vad du gör på andra sidor.</p></details><details><summary>Hur tjänar ni pengar?<i aria-hidden="true">+</i></summary><p>Under <b>Tips och prylar</b> finns tydligt märkta reklamlänkar till butiker. Köper du något där får vi en liten ersättning. Det kostar inget extra för dig, och vi lämnar aldrig ut uppgifter om dig.</p></details><details><summary>Måste jag visa hur mycket jag väger?<i aria-hidden="true">+</i></summary><p>Nej. Du kan välja att bara dela <b>procent</b>, till exempel "−4 %". Eller inte dela något alls.</p></details><details><summary>Fungerar det på Android?<i aria-hidden="true">+</i></summary><p>Ja. Viktresan fungerar på iPhone, Android och dator. Du behöver inte ladda ner något från App Store eller Google Play.</p></details><details><summary>Hur lägger jag appen på hemskärmen?<i aria-hidden="true">+</i></summary><p><b>iPhone:</b> öppna i Safari, tryck på dela-knappen och välj <b>Lägg till på hemskärmen</b>.<br><b>Android:</b> öppna i Chrome, tryck på menyn ⋮ och välj <b>Lägg till på startskärmen</b>.</p></details><details><summary>Kan jag radera allt?<i aria-hidden="true">+</i></summary><p>Ja. Under Profil kan du ladda ner eller radera alla dina uppgifter. Då försvinner allt direkt.</p></details><details><summary>Kan jag visa mina värden för läkaren?<i aria-hidden="true">+</i></summary><p>Ja. Under <b>Rapport till vården</b> gör du en sammanfattning av vikt, BMI, mått och blodvärden. Spara den som PDF eller skicka en länk. Länken slutar gälla av sig själv och kan stängas av när du vill.</p></details><details><summary>Ersätter appen läkare eller dietist?<i aria-hidden="true">+</i></summary><p>Nej. Kalorier och mål är uppskattningar. Prata med vården innan du gör stora förändringar.</p></details>
+      </div>
+    </section>
+
+    <section class="lp-final">
+      <div data-reveal><span class="lp-kicker">Redo?</span><h2 class="lp-h2">Börja din resa idag.</h2>
+        <p class="lp-sub">Det tar en minut att komma igång.</p>
+        <div class="lp-ctas"><a class="lp-btn primary" href="#/registrera">Börja din resa <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="lp-btn ghost" href="#/login">Logga in</a></div></div>
+      <div class="lp-share" data-reveal><b style="font-size:17px">Känner du någon som vill följa med?</b>
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
   <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
-    <span style="width:36px;height:36px;border-radius:18px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">F</span>Facebook</a><a href="https://wa.me/?text=Viktresan%20%E2%80%93%20en%20gratis%20app%20f%C3%B6r%20att%20g%C3%A5%20ner%20i%20vikt%20tillsammans%20%F0%9F%92%9C%20https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
-    <span style="width:36px;height:36px;border-radius:18px;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">W</span>WhatsApp</a><a href="https://twitter.com/intent/tweet?text=Viktresan%20%E2%80%93%20en%20gratis%20app%20f%C3%B6r%20att%20g%C3%A5%20ner%20i%20vikt%20tillsammans%20%F0%9F%92%9C&url=https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
+    <span style="width:36px;height:36px;border-radius:18px;background:#1877F2;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">F</span>Facebook</a><a href="https://wa.me/?text=Viktresan%20%E2%80%93%20en%20app%20f%C3%B6r%20att%20g%C3%A5%20ner%20i%20vikt%20tillsammans%20%F0%9F%92%9C%20https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
+    <span style="width:36px;height:36px;border-radius:18px;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">W</span>WhatsApp</a><a href="https://twitter.com/intent/tweet?text=Viktresan%20%E2%80%93%20en%20app%20f%C3%B6r%20att%20g%C3%A5%20ner%20i%20vikt%20tillsammans%20%F0%9F%92%9C&url=https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
     <span style="width:36px;height:36px;border-radius:18px;background:#1B1D1C;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">X</span>X</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
-    <span style="width:36px;height:36px;border-radius:18px;background:#0A66C2;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">L</span>LinkedIn</a><a href="mailto:?subject=F%C3%B6lj%20med%20p%C3%A5%20Viktresan&body=Viktresan%20%E2%80%93%20en%20gratis%20app%20f%C3%B6r%20att%20g%C3%A5%20ner%20i%20vikt%20tillsammans%20%F0%9F%92%9C%20https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
+    <span style="width:36px;height:36px;border-radius:18px;background:#0A66C2;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">L</span>LinkedIn</a><a href="mailto:?subject=F%C3%B6lj%20med%20p%C3%A5%20Viktresan&body=Viktresan%20%E2%80%93%20en%20app%20f%C3%B6r%20att%20g%C3%A5%20ner%20i%20vikt%20tillsammans%20%F0%9F%92%9C%20https%3A%2F%2Fviktresan.online%2F" target="_blank" rel="noopener" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--field-line);background:#fff;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600">
     <span style="width:36px;height:36px;border-radius:18px;background:#7B5EA7;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px">@</span>E-post</a>
-</div>
+</div></div>
     </section>
+  </div>
 
-    <footer class="stack" style="gap:6px;text-align:center;font-size:13px;color:var(--muted);padding-bottom:12px">
-      <span>Viktresan görs av Techcom Consulting AB</span>
-      <span><a href="#/villkor">Villkor</a> · <a href="#/integritet">Integritet</a> · <a href="mailto:techcomconsultingab@gmail.com">Kontakt</a></span>
-    </footer>
+  <footer class="lp-foot"><div class="lp-wrap">
+    <span>Viktresan görs av Techcom Consulting AB</span><br>
+    <span><a href="#/villkor">Villkor</a> · <a href="#/integritet">Integritet</a> · <a href="mailto:techcomconsultingab@gmail.com">Kontakt</a> · <a href="/butik/">Butik</a></span><br><span style="font-size:12px">Filmer: Mixkit</span>
+  </div></footer>
   </div></div><!--/LANDING--></main>
 <nav id="nav" class="nav hidden" aria-label="Huvudmeny"></nav>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
