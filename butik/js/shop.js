@@ -42,26 +42,29 @@ async function homeView() {
   app.innerHTML = `
     <section class="hero">
       <div>
-        <h1>Din resa mot en <em>lättare vardag</em></h1>
-        <p>Viktresan är en gratis app för vikt, mått, kost och träning. Dela resan med familj och vänner – och peppa varandra hela vägen.</p>
-        <div class="hero-btns"><a class="btn primary" href="/">Öppna appen gratis</a><a class="btn" href="#/butik">Till butiken</a></div>
+        <span class="eyebrow"><i></i>Gratis app och utvald butik</span>
+        <h1>Din viktresa.<br><span>Ditt tempo.</span></h1>
+        <p>Viktresan är en gratis app för vikt, mått, kost och träning. Här i butiken hittar du saker som gör vardagen lite enklare.</p>
+        <div class="hero-btns"><a class="btn primary" href="#/butik">Till butiken</a><a class="btn" href="/">Öppna appen gratis</a></div>
       </div>
       <div class="hero-art" aria-hidden="true">
+        <img class="poster" src="../assets/video/jogga.jpg" alt="">
+        <video muted playsinline loop autoplay preload="metadata" poster="../assets/video/jogga.jpg"><source src="../assets/video/jogga.webm" type="video/webm"><source src="../assets/video/jogga.mp4" type="video/mp4"></video>
+        <span class="tag-ex">Exempel</span>
         <div class="phone"><span class="muted small" style="font-weight:600">Sedan start</span><span class="ph-big">−6,4 kg</span><span class="ph-chip">−0,8 kg sedan förra</span>
           <span class="muted small" style="font-weight:600;margin-top:6px">Mot målet</span><div class="ph-bar"><i></i></div>
-          <svg viewBox="0 0 200 70" style="margin-top:auto"><path d="M5 15 C40 18 50 30 80 34 S130 44 150 52 195 60 195 60" fill="none" stroke="#7B5EA7" stroke-width="4" stroke-linecap="round"/></svg></div>
-        <div class="float-card" style="top:12%;left:6%">🏅 Nytt märke!</div>
-        <div class="float-card" style="bottom:14%;right:6%">💜 Anna peppade dig</div>
+          <svg viewBox="0 0 200 70" style="margin-top:auto"><path d="M5 15 C40 18 50 30 80 34 S130 44 150 52 195 60 195 60" fill="none" stroke="#2B5442" stroke-width="4" stroke-linecap="round"/></svg></div>
+        <div class="float-card" style="top:16%;right:6%"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M9 13.5 8 21l4-2 4 2-1-7.5"/></svg> Nytt märke</div>
       </div>
     </section>
 
     <section class="section">
       <div class="section-head"><h2>Allt i en app</h2></div>
       <div class="features">
-        <div class="feature"><span class="ic">⚖️</span><b>Vikt och mått</b><span class="muted small">Se din resa i grafer och procent.</span></div>
-        <div class="feature"><span class="ic">🥗</span><b>Kost och träning</b><span class="muted small">Skanna maten och räkna kalorier.</span></div>
-        <div class="feature"><span class="ic">🩺</span><b>Blodvärden</b><span class="muted small">Rapport till vården med ett tryck.</span></div>
-        <div class="feature"><span class="ic">👨‍👩‍👧</span><b>Tillsammans</b><span class="muted small">Dela privat och peppa varandra.</span></div>
+        <div class="feature"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M8 9a5 5 0 0 1 8 0l-3 2"/></svg></span><b>Vikt och mått</b><span class="muted small">Se din resa i grafer och procent.</span></div>
+        <div class="feature"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13h16a8 8 0 0 1-16 0z"/><path d="M9 9c0-2 1.5-3 3-3M14 9c0-3 2-4 4-4"/></svg></span><b>Kost och träning</b><span class="muted small">Skanna maten och räkna kalorier.</span></div>
+        <div class="feature"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M7 12h3l1.5-2 2 4 1.5-2H17"/></svg></span><b>Hälsa</b><span class="muted small">Blodvärden, blodtryck och rapport till vården.</span></div>
+        <div class="feature"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8"/></svg></span><b>Tillsammans</b><span class="muted small">Dela privat och peppa varandra.</span></div>
       </div>
     </section>
 
@@ -72,7 +75,7 @@ async function homeView() {
 
     <section class="banner-app">
       <div><h2>Kom igång idag – helt gratis</h2><p>Fungerar på iPhone och Android. Ingen app-butik behövs.</p></div>
-      <a class="btn" href="/">Skapa konto</a>
+      <a class="btn" href="/#/registrera">Skapa konto</a>
     </section>
     ${s.freeShippingOver ? `<p class="muted small" style="text-align:center;margin-top:22px">Fri frakt när du handlar för minst ${kr(s.freeShippingOver)}.</p>` : ''}`;
 }
@@ -116,10 +119,10 @@ async function productView(id) {
           <button class="btn primary" data-add style="flex:1;min-width:200px">Lägg i varukorgen</button>
         </div>
         <div class="trust">
-          <div>🚚 <span>Leverans ${esc(p.delivery || '5–10 arbetsdagar')}</span></div>
-          <div>↩️ <span>14 dagars ångerrätt</span></div>
-          <div>🔒 <span>Säker betalning</span></div>
-          <div>💬 <span>Svensk kundtjänst</span></div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Leverans ${esc(p.delivery || '5–10 arbetsdagar')}</span></div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>14 dagars ångerrätt</span></div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Säker betalning</span></div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Svensk kundtjänst</span></div>
         </div>
       </div>
     </div>`;
