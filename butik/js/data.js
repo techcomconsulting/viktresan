@@ -54,3 +54,11 @@ export async function loadSettings() {
   } catch { settings = { ...DEFAULT_SETTINGS }; }
   return settings;
 }
+
+// Skickar kontaktformuläret till databasen (admin läser under Meddelanden).
+export async function sendMessage(m) {
+  const s = (v) => ({ stringValue: String(v ?? '') });
+  const body = { fields: { name: s(m.name), email: s(m.email), topic: s(m.topic), order: s(m.order), text: s(m.text), status: s('new'), at: { timestampValue: new Date().toISOString() } } };
+  const r = await fetch(`${BASE}/messages?key=${KEY}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if (!r.ok) throw new Error('send ' + r.status);
+}

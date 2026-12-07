@@ -244,7 +244,7 @@ export async function landingView(el) {
 
   <footer class="lp-foot"><div class="lp-wrap">
     <span>Viktresan görs av ${COMPANY}</span><br>
-    <span><a href="#/villkor">Villkor</a> · <a href="#/integritet">Integritet</a> · <a href="mailto:${CONTACT}">Kontakt</a> · <a href="/butik/">Butik</a></span><br><span style="font-size:12px">Filmer: Mixkit</span>
+    <span><a href="#/villkor">Villkor</a> · <a href="#/integritet">Integritet</a> · <a href="/butik/#/kontakt">Kontakt</a> · <a href="/butik/">Butik</a></span><br><span style="font-size:12px">Filmer: Mixkit</span>
   </div></footer>
   </div>`;
   if (typeof window !== 'undefined' && el.querySelector) wireLanding(el);

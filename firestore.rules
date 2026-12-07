@@ -143,6 +143,22 @@ service cloud.firestore {
       allow read: if signedIn();
       allow write: if isAdmin();
     }
+    // Kontaktformuläret på hemsidan. Vem som helst får skicka, bara admin läser.
+    match /messages/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['name', 'email', 'topic', 'order', 'text', 'status', 'at'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 60
+        && request.resource.data.email is string && request.resource.data.email.size() <= 120
+        && request.resource.data.email.matches('^[^@ ]+@[^@ ]+[.][^@ ]+$')
+        && request.resource.data.topic in ['order', 'product', 'app', 'return', 'other']
+        && request.resource.data.order is string && request.resource.data.order.size() <= 40
+        && request.resource.data.text is string && request.resource.data.text.size() > 0 && request.resource.data.text.size() <= 2000
+        && request.resource.data.status == 'new'
+        && request.resource.data.at is timestamp
+        && request.resource.data.at > request.time - duration.value(10, 'm')
+        && request.resource.data.at < request.time + duration.value(10, 'm');
+      allow read, update, delete: if isAdmin();
+    }
+
     // Tips från användarna. Admin läser. Man kan ta bort sina egna (när kontot raderas).
     match /feedback/{id} {
       allow create: if signedIn()

@@ -1,3 +1,4 @@
+import { sendMessage } from './data.js';
 // Köpvillkor, integritet och kontakt för butiken.
 export const COMPANY = { name: 'Techcom Consulting AB', orgnr: '', email: 'techcomconsultingab@gmail.com', returnAddress: '' };
 
@@ -62,11 +63,47 @@ export function privacyView(el) {
 export function contactView(el) {
   el.innerHTML = `<article class="doc">
     <h1>Kontakt</h1>
-    <p>Har du frågor om en beställning, en produkt eller appen? Hör av dig så svarar vi så snart vi kan, oftast inom en arbetsdag.</p>
-    <h2>E-post</h2>
-    <p><a href="mailto:${COMPANY.email}">${COMPANY.email}</a></p>
+    <p>Har du frågor om en beställning, en produkt eller appen? Skriv till oss här så svarar vi via e-post, oftast inom en arbetsdag.</p>
+    <form class="cform" novalidate>
+      <div class="cgrid">
+        <label class="cf"><span>Ditt namn</span><input id="c-name" maxlength="60" autocomplete="name" required></label>
+        <label class="cf"><span>Din e-post</span><input id="c-email" type="email" maxlength="120" autocomplete="email" inputmode="email" required></label>
+      </div>
+      <div class="cgrid">
+        <label class="cf"><span>Det gäller</span><select id="c-topic">
+          <option value="order">En beställning</option><option value="product">En produkt</option><option value="return">Ånger eller retur</option><option value="app">Appen</option><option value="other" selected>Något annat</option></select></label>
+        <label class="cf"><span>Ordernummer (om du har)</span><input id="c-order" maxlength="40"></label>
+      </div>
+      <label class="cf"><span>Meddelande</span><textarea id="c-text" maxlength="2000" rows="6" required></textarea></label>
+      <input id="c-web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <p class="cerr hidden" role="alert"></p>
+      <button class="btn primary" type="submit">Skicka meddelande</button>
+      <p class="muted small">Vi använder bara dina uppgifter för att svara dig. Läs mer under <a href="#/integritet">Integritet</a>.</p>
+    </form>
+    <div class="csent hidden"><div class="cok"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>Tack! Vi har fått ditt meddelande.</h2><p>Vi svarar till din e-post så snart vi kan.</p></div>
     <h2>Företag</h2>
     <p>${seller()}</p>
-    <p style="margin-top:16px"><a class="btn primary" href="mailto:${COMPANY.email}?subject=Fr%C3%A5ga%20om%20butiken">Skicka mejl</a></p>
   </article>`;
+  const f = el.querySelector('.cform');
+  const $ = (id) => el.querySelector('#' + id);
+  const err = el.querySelector('.cerr');
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fail = (t) => { err.textContent = t; err.classList.remove('hidden'); };
+    err.classList.add('hidden');
+    const m = { name: $('c-name').value.trim(), email: $('c-email').value.trim(), topic: $('c-topic').value, order: $('c-order').value.trim(), text: $('c-text').value.trim() };
+    if (!m.name) return fail('Skriv ditt namn.');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m.email)) return fail('Skriv en riktig e-postadress, så vi kan svara dig.');
+    if (!m.text) return fail('Skriv ett meddelande.');
+    const btn = f.querySelector('button');
+    btn.disabled = true; btn.textContent = 'Skickar…';
+    try {
+      if (!$('c-web').value) await sendMessage(m);
+      f.classList.add('hidden'); el.querySelector('.csent').classList.remove('hidden');
+    } catch {
+      fail('Det gick inte att skicka. Kontrollera internet och försök igen.');
+      btn.disabled = false; btn.textContent = 'Skicka meddelande';
+    }
+  });
 }
